@@ -1,0 +1,1 @@
+const e=38/255;function t(e){let t=e.data.get(0);return!!t&&typeof t.value==`number`&&!!(t.value&32)}function n(e,n){return t(e)?n?`hidden`:`translucent`:`opaque`}export{n,t as r,e as t};

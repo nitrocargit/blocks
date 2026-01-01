@@ -1,0 +1,1 @@
+const e=globalThis.__pageAssets??(typeof document<`u`?new URL(`assets/`,document.baseURI).href:`./assets/`);export{e as t};
